@@ -61,7 +61,7 @@ Includes the validation node's code.
 
 ### 📐 [n8n-production-patterns](https://github.com/joaolombabr/n8n-production-patterns)
 
-Thirteen patterns for running AI agents in n8n against real money, each traced
+Sixteen patterns for running AI agents in n8n against real money, each traced
 to a specific incident — including the parts of the n8n execution model that
 are not documented anywhere.
 
