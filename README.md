@@ -7,6 +7,7 @@
 Production AI agents and integration pipelines — built, hardened, and kept running.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-joaolomba.vercel.app-ff6a00?style=flat-square&logo=vercel&logoColor=white)](https://joaolomba.vercel.app)
+[![Résumé](https://img.shields.io/badge/R%C3%A9sum%C3%A9-PDF-555?style=flat-square)](https://joaolomba.vercel.app/Joao_Paulo_Lomba_CV_EN.pdf)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-joaolombadev-0A66C2?style=flat-square)](https://www.linkedin.com/in/joaolombadev/)
 [![Email](https://img.shields.io/badge/Email-joaolombadev@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:joaolombadev@gmail.com)
 [![Location](https://img.shields.io/badge/Bahia,%20Brazil-UTC--3%20·%20Remote-555?style=flat-square)](#)
@@ -155,7 +156,7 @@ are on the [portfolio](https://joaolomba.vercel.app).
 |---|---|---|
 | [atend-ia](https://github.com/joaolombabr/atend-ia) | Chatbot with context persistence, built for integration with support channels | FastAPI · Claude API · PostgreSQL · Redis |
 | [api-tarefas-spring](https://github.com/joaolombabr/api-tarefas-spring) | REST API with DTOs, validation, filters and global error handling | Java 17 · Spring Boot 3.2 |
-| [aws-automation-scripts](https://github.com/joaolombabr/aws-automation-scripts) | Infrastructure automation scripts for AWS | AWS · Bash/PowerShell |
+| [ai-rag-dashboard](https://github.com/joaolombabr/ai-rag-dashboard) | RAG over your own documents — upload, ask, get answers with their sources | FastAPI · React · OpenAI · pgvector |
 
 <div align="center">
 
